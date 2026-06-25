@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us - TechNova</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar">
+        <h2 class="logo">TechNova</h2>
+
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="product.html">Product</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+    </nav>
+
+    <!-- Contact Form -->
+    <section class="contact-section">
+        <h1>Registration / Contact Form</h1>
+
+        <form class="contact-form">
+
+            <!-- Full Name -->
+            <label>Full Name:</label>
+            <input type="text"
+                   placeholder="Enter your name"
+                   required>
+
+            <!-- Email -->
+            <label>Email:</label>
+            <input type="email"
+                   placeholder="Enter your email"
+                   required>
+
+            <!-- Phone -->
+            <label>Phone Number:</label>
+            <input type="tel"
+                   pattern="[0-9]{10}"
+                   placeholder="10-digit number"
+                   required>
+
+            <!-- Date -->
+            <label>Date:</label>
+            <input type="date" required>
+
+            <!-- Dropdown -->
+            <label>Select Plan:</label>
+            <select required>
+                <option value="">Choose a Plan</option>
+                <option>Basic</option>
+                <option>Pro</option>
+                <option>Enterprise</option>
+            </select>
+
+            <!-- Radio Buttons -->
+            <label>Gender:</label>
+
+            <div class="radio-group">
+                <input type="radio" name="gender" required> Male
+                <input type="radio" name="gender"> Female
+            </div>
+
+            <!-- Checkboxes -->
+            <label>Services Interested In:</label>
+
+            <div class="checkbox-group">
+                <input type="checkbox"> Web Development
+                <input type="checkbox"> Cloud Services
+                <input type="checkbox"> Analytics
+            </div>
+
+            <!-- Text Area -->
+            <label>Message:</label>
+            <textarea rows="5"
+                      placeholder="Write your message here..."
+                      required></textarea>
+
+            <!-- Buttons -->
+            <div class="buttons">
+                <input type="submit" value="Submit">
+                <input type="reset" value="Reset">
+            </div>
+
+        </form>
+    </section>
+
+</body>
+</html>
